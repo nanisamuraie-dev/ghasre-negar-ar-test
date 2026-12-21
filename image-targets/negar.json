@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/negar_luminance.jpg",
+  "metadata": null,
+  "name": "negar",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 197,
+    "width": 2362,
+    "height": 3149,
+    "isRotated": true,
+    "originalWidth": 2362,
+    "originalHeight": 3543
+  },
+  "resources": {
+    "originalImage": "negar_original.jpg",
+    "croppedImage": "negar_cropped.jpg",
+    "thumbnailImage": "negar_thumbnail.jpg",
+    "luminanceImage": "negar_luminance.jpg"
+  },
+  "created": 1797836433643,
+  "updated": 1797836433643
+}
